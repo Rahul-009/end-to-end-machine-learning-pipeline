@@ -1,0 +1,13 @@
+boto3
+joblib
+lightgbm
+matplotlib
+mlflow
+nltk
+dvc
+dvc[s3]
+numpy
+pandas
+wordcloud
+seaborn
+-e .
